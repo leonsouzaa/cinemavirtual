@@ -1,0 +1,64 @@
+<!DOCTYPE>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - CineTerj</title>
+    <link href="Css/index.css" rel="stylesheet"> 
+    <link href="Css/cadastro.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Open+Sans:wght@400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Barra de navegação igual à home -->
+  <header class="navbar">
+    <div class="logo">Cinema CineTerj</div>
+    <nav>
+      <a href="index.html">FILMES</a>
+      <a href="programacao.html">PROGRAMAÇÃO</a>
+    </nav>
+  </header>
+
+  <!-- Container do cadastro -->
+  <main class="cadastro-container">
+    <h1>Cadastre-se</h1>
+    <form>
+      <div class="form-group">
+        <label for="nome">Nome Completo</label>
+        <input type="text" id="nome" placeholder="Digite seu nome completo" required>
+        </div>
+        <div class="form-group">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" placeholder="Digite seu e-mail" required>
+        </div>
+        <div class="form-group">
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" placeholder="Digite sua senha" required>
+        </div>
+        <button type="submit" class="btn-cadastrar">Cadastrar</button>
+        <p class="login">Já tem conta? <a href="login.html">Entrar</a></p>
+    </form>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="footer_coluna">
+            <h3 class="footer_titulo">Menu</h3>
+            <a class="footer_txt" href="index.html">Cartaz</a>
+            <a class="footer_txt" href="Programação.html">Programação Especial Dia do Cinema 30/09 </a>
+            <a class="footer_txt" href="placeholder.html">Bilheteria</a>
+        </div>
+        <div class="footer_coluna">
+            <h3 class="footer_titulo">Nossas redes</h3>
+            <a class="footer_txt">Instagram @CineTerj</a>
+            <a class="footer_txt">Facebook @CineTerj</a>
+            <a class="footer_txt">Twitter @CineTerj </a>
+        </div>
+        <div class="footer-content">
+            <p>&copy; 2025 Cinema CineTerj. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
